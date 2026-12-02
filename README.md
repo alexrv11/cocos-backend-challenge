@@ -1,6 +1,6 @@
-# Cocos Capital - Trading Platform
+# Trading Platform
 
-Full-stack trading platform built as a coding challenge for Cocos Capital. Allows users to register, browse market instruments, manage a portfolio, and place buy/sell orders.
+Full-stack trading platform allows users to register, browse market instruments, manage a portfolio, and place buy/sell orders.
 
 ## Architecture
 
